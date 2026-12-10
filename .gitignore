@@ -1,0 +1,7 @@
+aircanvas_env/
+__MACOSX/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.vscode/
+Untitled*.ipynb
