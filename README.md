@@ -17,5 +17,5 @@ A computer vision virtual whiteboard built with Python, OpenCV, and MediaPipe Ha
 ## Setup & Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/tanyagupt215/TanyaGupta_AirCanvas.git
+cd TanyaGupta_AirCanvas
